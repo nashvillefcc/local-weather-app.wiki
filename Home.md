@@ -24,4 +24,4 @@ This is a write-up of what we did, what we are doing and what we have learned as
    1. How to open a new branch (never directly work on Master or Develop!)
    1. How to push a branch and create a Pull Request
 
-# [Project Purpose](#project-purpose)
+## [Project Purpose](#project-purpose)
