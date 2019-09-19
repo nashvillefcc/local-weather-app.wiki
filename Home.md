@@ -25,3 +25,16 @@ This is a write-up of what we did, what we are doing and what we have learned as
    1. How to push a branch and create a Pull Request
 
 ## [Project Purpose](#project-purpose)
+The purpose of this project is to give team members a chance to learn what it is like to work in a setting as close to real world as possible.
+
+Using the FreeCodeCamp Take Home project, Local Weather App, we came together to design, create and deploy our first app. Team members will:
+* learn how to better use their code editors
+* learn how to better use git and GitHub
+* learn how to contribute to a project on GitHub
+* learn how to utilize a KanBan style project board
+* learn how to use GitHub Issues for tracking
+* learn how to use source control management (i.e. cloning, pulling, committing, pushing, etc)
+* improve their basic html, css and javascript skills
+* improve their remote communication skills
+* improve their mentoring and menteeing skills through pair-programming
+* and more...
