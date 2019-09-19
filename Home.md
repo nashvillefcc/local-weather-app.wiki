@@ -6,7 +6,7 @@ This is the internal documentation for project team members.
 1. Project Scope
 
    1. Goals and Deliverables
-   1. Design and Mockups
+   1. [Design and Mockups](https://github.com/nashvillefcc/local-weather-app/wiki/Design-&-Mockups)
 
 1. Project Plan
 
