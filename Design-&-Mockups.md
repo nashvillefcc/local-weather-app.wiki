@@ -1,0 +1,1 @@
+![Mockup of Local Weather App](https://github.com/nashvillefcc/local-weather-app/blob/foundation/setup/design/mockup-local-weather-app.jpg)
