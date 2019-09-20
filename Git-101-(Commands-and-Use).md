@@ -1,10 +1,12 @@
 # Git 101
 
-## Setup 
-### 0. If you don't have git installed, go to 
+## 0. If you don't have git installed, go to 
          https://git-scm.com/download/
-### 1. Open Terminal if you're on a mac or VS code. CMD for Windows.
-### 2. Go to the folder where you're cloning the repository
+
+## 1. Open Terminal if you're on a mac or VS code. CMD for Windows.
+
+## 2. Go to the folder where you're cloning the repository
+
    2a. cd is the command to choose a directory 
    2b. mkdir makes a new directory
 
@@ -34,6 +36,8 @@ Branches are used to develop features isolated from each other. The master branc
 
 ### 5. Add & Commit
 
+For the sake of demonstration, I have re-created the branch branchityMcBranchsteen and in it made a new directory which contains a text file. 
+
     5a. When you have made some progress with your code, it is always favorable to push it to your branch. 
        git add <filename> (specifies a file to stage to be pushed)
        git add . (includes all modified files in branch)
@@ -41,5 +45,9 @@ Branches are used to develop features isolated from each other. The master branc
        git commit -m "Commit message"
     5c. Now the file is committed to the HEAD, but not in your remote repository yet.
        git push origin <branch>
+
+![Fig 5.](https://i.imgur.com/v3XH1Ss.png)
+
+
 
 
