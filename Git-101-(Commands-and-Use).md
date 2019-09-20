@@ -7,8 +7,8 @@
 
 ## 2. Go to the folder where you're cloning the repository
 
-   2a. cd is the command to choose a directory <br>
-   2b. mkdir makes a new directory
+    2a. cd is the command to choose a directory <br>
+    2b. mkdir makes a new directory
 
 ![Fig 2](https://i.imgur.com/pSSSBql.png)
 
