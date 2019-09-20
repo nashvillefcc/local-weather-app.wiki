@@ -1,7 +1,7 @@
 # Git 101
 
 ## 0. If you don't have git installed, go to 
-         [https://git-scm.com/download/](https://git-scm.com/download/)
+         [Git Download Page](https://git-scm.com/download/)
 
 ## 1. Open Terminal if you're on a mac or VS code. CMD for Windows.
 
