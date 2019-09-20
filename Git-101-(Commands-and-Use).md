@@ -8,7 +8,7 @@
    2a. cd is the command to choose a directory 
    2b. mkdir makes a new directory
 
-![Fig 2](https://imgur.com/sNv81KY)
+![Fig 2](https://i.imgur.com/pSSSBql.png)
 
 ### 3. Here's where you clone the repository. Enter the following command:
 
@@ -16,18 +16,21 @@
 
 You should see the following if the clone was successful:
 
-![Fig 3](https://imgur.com/a/thwP0fl)
+![Fig 3](https://i.imgur.com/sNv81KY.png)
 
 ### 4. Branching (Here's some reading because this is important)
 
-Branches are used to develop features isolated from each other. The master branch is the "default" branch when you create a repository. However, you'll be making merge requests to the development branch _ONLY_. All of the coding you'll be doing will be in a branch you create for a specific ticket. When that ticket is resolved you may request a merge back to the development branch.
+Branches are used to develop features isolated from each other. The master branch is the "default" branch when you create a repository. However, you'll be making merge requests to the development branch _ONLY_. All of the coding you'll be doing will be in a branch you create for a specific ticket. When that ticket is resolved you may request a merge back to the 'develop' branch.
 
     4a. create a new branch named "branchityMcBranchsteen" (or whatever you want to call it) and switch to it using
-       git checkout -b branchityMcBranchsteen
+       git switch -c branchityMcBranchsteen  (-c is the command to create)
     4b. switch back to development
-       git checkout development
+       git switch develop
     4c. and delete the branch
-       git branch -d branchityMcBranchsteen      
+       git branch -d branchityMcBranchsteen  (-d is the command to delete a branch)
+
+![Fig 4](https://i.imgur.com/EaALp4V.png)
+
 
 ### 5. Add & Commit
 
